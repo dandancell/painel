@@ -1,0 +1,16 @@
+{
+  "itens": {
+    "bolo-chocolate": true,
+    "torta-morango": false,
+    "brigadeiro": true
+  },
+  "promo": {
+    "enabled": true,
+    "text": "Promoção de aniversário: 20% off em bolos!"
+  },
+  "branding": {
+    "hours": "9h–18h",
+    "instagram": "@docesdamaria",
+    "location": "Boa Viagem - Recife"
+  }
+}
